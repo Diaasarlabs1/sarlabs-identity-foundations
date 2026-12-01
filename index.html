@@ -683,8 +683,9 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 #ts a{color:inherit;text-decoration:none}
 #ts svg{display:block}
 #ts :focus-visible{outline:3px solid var(--ru);outline-offset:3px;border-radius:4px}
-#ts .t-mi{font-family:var(--mono);font-size:11.5px;line-height:1.4;letter-spacing:.04em;text-transform:uppercase;font-weight:500}
+#ts .t-mi{font-family:var(--mono);font-size:11.5px;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
 #ts .t-lo{color:var(--lo)}
+#ts .t-mi b{font-weight:500}
 #ts .t-g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
 #ts .t-sheet{position:relative;min-height:100svh;padding:14px var(--m) 14px;display:flex;flex-direction:column;background:var(--bg);color:var(--fg);overflow:hidden;transform-origin:50% 0;will-change:transform}
 #ts .t-sheet::after{content:"";position:absolute;inset:0;background:var(--black);opacity:var(--veil,0);pointer-events:none;z-index:9}
@@ -707,7 +708,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 #ts .t-ticks i::before{content:"";position:absolute;left:0;top:0;width:2px;height:7px;background:var(--tick);transform-origin:top;transition:transform .6s var(--ease)}
 #ts .t-ticks i:last-child::after{content:"";position:absolute;right:0;top:0;width:2px;height:7px;background:var(--tick)}
 #ts .t-ticks.t-foot{margin:0 0 8px}
-#ts .t-body{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:28px;padding-block:clamp(28px,4vh,56px)}
+#ts .t-body{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:clamp(14px,2.4vh,28px);padding-block:clamp(16px,3vh,48px)}
 #ts .t-prog{display:inline-flex;align-items:center;gap:8px}
 #ts .t-prog i{display:block;width:64px;height:6px;border-radius:999px;background:color-mix(in srgb,var(--fg) 18%,transparent);overflow:hidden;position:relative}
 #ts .t-prog i::after{content:"";position:absolute;inset:0;background:var(--fg);transform-origin:left;transform:scaleX(var(--q,0))}
@@ -729,26 +730,29 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 #ts .t-lu .t-ar{font-family:var(--ar);letter-spacing:0;line-height:1.25;padding-bottom:.02em;text-align:left}
 #ts .t-lu .t-cap{display:flex;justify-content:space-between;gap:10px;padding-top:12px}
 #ts .t-lu .t-cap b{font-weight:500}
-#ts .t-sl{grid-column:1/4;align-self:start;display:flex;flex-direction:column;gap:22px}
+#ts .t-sl{grid-column:1/4;align-self:start;display:flex;flex-direction:column;gap:clamp(12px,2.2vh,22px)}
 #ts .t-sl h2{font-size:clamp(52px,5.8vw,104px);font-weight:500;letter-spacing:-.05em;line-height:.88}
 #ts .t-sl p{font-size:15px;line-height:1.5;max-width:30ch}
 #ts .t-wl li{display:grid;grid-template-columns:4.2ch auto 8px;justify-content:start;align-items:center;gap:12px;min-height:36px}
 #ts .t-wl .t-t{font-size:clamp(20px,1.7vw,26px);letter-spacing:-.02em;line-height:1}
 #ts .t-wl .t-mk{width:8px;height:8px;border-radius:50%;background:var(--ru);transform:scale(0);transition:transform .35s var(--ease)}
 #ts .t-wl li.t-on .t-mk{transform:scale(1)}
-#ts .t-gs-g{grid-column:4/10;position:relative;min-height:min(60svh,640px)}
+#ts .t-gs-g{grid-column:4/10;position:relative;min-height:min(46svh,520px)}
 #ts .t-gs-g canvas{position:absolute;inset:0;width:100%;height:100%}
+#ts html:not(.t-js) .t-mk-l,#ts html:not(.t-js) .t-rd{display:none}
+#ts .t-gs-fb{display:none}
+#ts html:not(.t-js) .t-gs-fb{display:block;font-size:clamp(120px,16vw,300px);font-weight:600;letter-spacing:-.05em;line-height:1}
 #ts .t-mk-l{position:absolute;left:0;display:flex;align-items:center;gap:8px;transform:translateY(-50%)}
 #ts .t-mk-l::before{content:"";width:14px;height:2px;background:var(--fg)}
 #ts .t-rd{position:absolute;right:0;top:0;text-align:right;display:flex;flex-direction:column;gap:4px}
 #ts .t-rd b{font-family:var(--lat);font-size:28px;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums;text-transform:none}
-#ts .t-sr{grid-column:10/13;align-self:start;display:flex;flex-direction:column;gap:20px}
+#ts .t-sr{grid-column:10/13;align-self:start;display:flex;flex-direction:column;gap:clamp(10px,1.8vh,20px)}
 #ts .t-sr .t-blk{display:flex;flex-direction:column;gap:6px}
 #ts .t-set{font-size:17px;line-height:1.45;word-break:break-all;letter-spacing:.01em}
 #ts .t-set span{display:inline-block;will-change:transform}
 #ts .t-wf{grid-column:4/13;align-self:start;display:flex;align-items:baseline;gap:clamp(20px,2.4vw,40px);flex-wrap:wrap}
 #ts .t-wf div{display:flex;flex-direction:column;gap:8px;min-width:0;will-change:transform}
-#ts .t-wf p{white-space:nowrap;letter-spacing:-.02em;line-height:1}
+#ts .t-wf p{white-space:nowrap;letter-spacing:0}
 #ts .t-wf-k{grid-column:1/4;align-self:start;padding-top:2px}
 #ts .t-nh-g{grid-column:4/13;align-self:center;display:flex;align-items:flex-end;gap:clamp(16px,2vw,32px);min-width:0}
 #ts .t-nh-win{font-size:clamp(120px,18vw,340px);height:1.3em;overflow:hidden;flex:none}
@@ -809,8 +813,8 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 #ts .t-ticks i:nth-child(12)::before{transition-delay:440ms}
 #ts html.t-js [data-up]{opacity:0;transform:translateY(24px);transition:opacity .9s var(--snap),transform 1.1s var(--ease);transition-delay:var(--d,0ms)}
 #ts html.t-js .t-in [data-up]{opacity:1;transform:none}
-#ts html.t-js #ts-cover .t-lu .t-gx{clip-path:inset(0 0 100% 0);transform:translateY(18%);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0ms)}
-#ts html.t-js #ts-cover.t-in .t-lu .t-gx{clip-path:inset(0 0 0 0);transform:none}
+#ts html.t-js #ts-cover .t-lu .t-gx{clip-path:inset(-40% -10% 100% -10%);transform:translateY(18%);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0ms)}
+#ts html.t-js #ts-cover.t-in .t-lu .t-gx{clip-path:inset(-40% -10% -40% -10%);transform:none}
 @media (max-width:1100px){#ts .t-cv-h,#ts .t-idx,#ts .t-sl,#ts .t-s-ol .t-sl{grid-column:1/13}
 #ts .t-lineup{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
 #ts .t-gs-g{grid-column:1/13;min-height:52svh}
@@ -818,7 +822,8 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 #ts .t-nh-t{grid-template-columns:1fr;row-gap:14px}
 #ts .t-nh-t .t-k,#ts .t-nh-t .t-tx,#ts .t-nh-t .t-tx2{grid-column:1/-1}
 #ts .t-roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:700px){#ts .t-rail .t-b{display:none}
+@media (max-width:700px){#ts .t-wf p{white-space:normal}
+#ts .t-rail .t-b{display:none}
 #ts .t-rail .t-a{grid-column:1/8}
 #ts .t-rail .t-c{grid-column:8/13}
 #ts .t-idx a{grid-template-columns:3ch 1fr 3ch}
@@ -999,7 +1004,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
       <a href="#ts-geist" data-up style="--d:80ms"><span class="t-mi">01</span><span class="t-nm" style="font-weight:500">Geist</span><span class="t-mi t-lo t-rl">Screen</span><span class="t-mi t-pg">02</span></a>
       <a href="#ts-haas" data-up style="--d:140ms"><span class="t-mi">02</span><span class="t-nm" style="font-family:var(--haas);font-weight:500">Neue Haas Grotesk</span><span class="t-mi t-lo t-rl">Print</span><span class="t-mi t-pg">03</span></a>
       <a href="#ts-mono" data-up style="--d:200ms"><span class="t-mi">03</span><span class="t-nm" style="font-family:var(--mono);letter-spacing:-.03em">Geist Mono</span><span class="t-mi t-lo t-rl">Data</span><span class="t-mi t-pg">04</span></a>
-      <a href="#ts-kufi" data-up style="--d:260ms"><span class="t-mi">04</span><span class="t-nm" style="font-family:var(--ar);font-weight:600" lang="ar" dir="rtl">نوتو كوفي</span><span class="t-mi t-lo t-rl">Arabic</span><span class="t-mi t-pg">05</span></a>
+      <a href="#ts-kufi" data-up style="--d:260ms"><span class="t-mi">04</span><span class="t-nm" style="font-family:var(--ar);font-weight:600;letter-spacing:0" lang="ar" dir="rtl">نوتو كوفي</span><span class="t-mi t-lo t-rl">Arabic</span><span class="t-mi t-pg">05</span></a>
       <a href="#ts-scale" data-up style="--d:320ms"><span class="t-mi">05</span><span class="t-nm">Scale &amp; rules</span><span class="t-mi t-lo t-rl">System</span><span class="t-mi t-pg">06</span></a>
     </nav>
     <div class="t-lineup" id="ts-lineup">
@@ -1032,7 +1037,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
       </ul>
     </div>
     <div class="t-gs-g" id="ts-gs-g" role="img" aria-label="Geist specimen Aa on its cap, x-height, baseline and descender">
-      <canvas id="ts-gs-cv" aria-hidden="true"></canvas>
+      <canvas id="ts-gs-cv" aria-hidden="true"></canvas><span class="t-gs-fb" aria-hidden="true">Aa</span>
       <span class="t-mk-l t-mi" data-m="cap">Cap <span class="t-lo">—</span></span>
       <span class="t-mk-l t-mi" data-m="x">x-height <span class="t-lo">—</span></span>
       <span class="t-mk-l t-mi" data-m="base">Baseline <span class="t-lo">0.00</span></span>
@@ -1046,12 +1051,12 @@ html.js #cs [data-wipe-x]{clip-path:none}}
       <div class="t-blk"><span class="t-mi t-lo" data-scr>Marks</span><p class="t-set" data-set>&amp;@#%?!.,:;()®·—</p></div>
       <div class="t-blk"><span class="t-mi t-lo" data-scr>Licence</span><p class="t-mi">Vercel · SIL OFL 1.1 · web, apps, print, video</p></div>
     </div>
-    <div class="t-wf-k t-mi t-lo" data-scr>Sizes on screen · px / line</div>
+    <div class="t-wf-k t-mi t-lo" data-scr>Sizes on screen · proposed · px / line</div>
     <div class="t-wf" id="ts-wf">
-      <div><span class="t-mi t-lo">14 / 1.5</span><p style="font-size:14px">The brand owner's lab.</p></div>
-      <div><span class="t-mi t-lo">20 / 1.4</span><p style="font-size:20px">The brand owner's lab.</p></div>
-      <div><span class="t-mi t-lo">32 / 1.1</span><p style="font-size:32px;font-weight:500">The brand owner's lab.</p></div>
-      <div><span class="t-mi t-lo">56 / 0.95</span><p style="font-size:56px;font-weight:500;letter-spacing:-.04em">The brand owner's lab.</p></div>
+      <div><span class="t-mi t-lo">14 / 1.5 · 400</span><p style="font-size:14px;line-height:1.5">The brand owner's lab.</p></div>
+      <div><span class="t-mi t-lo">20 / 1.4 · 400</span><p style="font-size:20px;line-height:1.4">The brand owner's lab.</p></div>
+      <div><span class="t-mi t-lo">32 / 1.1 · 500</span><p style="font-size:32px;line-height:1.1;font-weight:500;letter-spacing:-.02em">The brand owner's lab.</p></div>
+      <div><span class="t-mi t-lo">48 / 1.0 · 500</span><p style="font-size:48px;line-height:1;font-weight:500;letter-spacing:-.04em">The brand owner's lab.</p></div>
     </div>
   </div>
   <div class="t-ticks t-foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -1109,11 +1114,11 @@ html.js #cs [data-wipe-x]{clip-path:none}}
       <div class="t-mo-big" id="ts-mo-big">#EDEDEC</div>
       <div class="t-mo-sub t-mi"><span>RGB <b id="ts-mo-rgb">237 237 236</b></span><span class="t-lo" id="ts-mo-name">Lab White</span><span class="t-lo">Q <b id="ts-mo-q">0.000</b></span></div>
     </div>
-    <ul class="t-reg t-mi" id="ts-reg"></ul>
+    <ul class="t-reg t-mi" id="ts-reg"><li><i style="--c:#EDEDEC"></i><span>Lab White</span><span>#EDEDEC</span></li><li><i style="--c:#D1CCC4"></i><span>Stone</span><span>#D1CCC4</span></li><li><i style="--c:#131313"></i><span>Lab Black</span><span>#131313</span></li><li><i style="--c:#342A48"></i><span>Smoky Amethyst</span><span>#342A48</span></li><li><i style="--c:#CCD5BC"></i><span>Olivine Grey</span><span>#CCD5BC</span></li><li><i style="--c:#7A98B3"></i><span>Dusty Steel Blue</span><span>#7A98B3</span></li><li><i style="--c:#D2512F"></i><span>Rust Brick</span><span>#D2512F</span></li></ul>
     <div class="t-tab" aria-label="Tabular figures">
       <span class="t-mi t-lo" data-scr>Tabular figures</span>
       <p class="t-col">1,111.11<br>8,808.08<br>0,040.50</p>
-      <p class="t-col">t = 1.000<br>φ = 1.618<br>θ = 45.00°</p>
+      <p class="t-col">t = 1.000<br>r = 1.618<br>a = 45.000</p>
       <p class="t-col">06b · 7<br>APR-0189<br>APR-0185</p>
     </div>
   </div>
@@ -1129,16 +1134,16 @@ html.js #cs [data-wipe-x]{clip-path:none}}
   <div class="t-body">
     <div class="t-sl">
       <span class="t-mi t-lo" dir="ltr" data-scr>Arabic · print and screen</span>
-      <h2 id="ts-h-kufi" lang="ar" data-up>نوتو كوفي</h2>
-      <p lang="ar" data-up style="--d:100ms">الخط العربي للعلامة، على الورق وعلى الشاشة.</p>
+      <h2 id="ts-h-kufi" lang="ar" dir="rtl" data-up>نوتو كوفي</h2>
+      <p dir="ltr" data-up style="--d:100ms;font-family:var(--lat);font-size:15px;line-height:1.5">The Arabic face for print and screen, set right to left.</p>
       <p class="t-mi t-lo" dir="ltr" data-up style="--d:160ms">Noto Kufi Arabic · Google Fonts · SIL OFL 1.1 · variable</p>
     </div>
-    <div class="t-kf-g" aria-hidden="true"><span class="t-w" id="ts-kf-w" lang="ar">أبجد هوز</span></div>
+    <div class="t-kf-g" aria-hidden="true"><span class="t-w" id="ts-kf-w" lang="ar" dir="rtl">أبجد هوز</span></div>
     <div class="t-roles" id="ts-roles">
-      <div><span class="t-mi t-lo" dir="ltr">Display · 800 · 1.15</span><p lang="ar" style="font-weight:800;font-size:34px;line-height:1.15">أبجد هوز</p></div>
-      <div><span class="t-mi t-lo" dir="ltr">Heading · 700 · 1.3</span><p lang="ar" style="font-weight:700;font-size:24px;line-height:1.3">حطي كلمن</p></div>
-      <div><span class="t-mi t-lo" dir="ltr">Body · 400 · 18 / 1.9</span><p lang="ar" style="font-weight:400;font-size:18px;line-height:1.9">سعفص قرشت ثخذ ضظغ</p></div>
-      <div><span class="t-mi t-lo" dir="ltr">Details · 600 · 13 / 1.6</span><p lang="ar" style="font-weight:600;font-size:13px;line-height:1.6">٠١٢٣٤٥٦٧٨٩ · 0123456789</p></div>
+      <div><span class="t-mi t-lo" dir="ltr">Display · 800 · 1.15</span><p lang="ar" dir="rtl" style="font-weight:800;font-size:34px;line-height:1.15">أبجد هوز</p></div>
+      <div><span class="t-mi t-lo" dir="ltr">Heading · 700 · 1.3</span><p lang="ar" dir="rtl" style="font-weight:700;font-size:24px;line-height:1.3">حطي كلمن</p></div>
+      <div><span class="t-mi t-lo" dir="ltr">Body · 400 · 18 / 1.9</span><p lang="ar" dir="rtl" style="font-weight:400;font-size:18px;line-height:1.9">سعفص قرشت ثخذ ضظغ</p></div>
+      <div><span class="t-mi t-lo" dir="ltr">Details · 600 · 13 / 1.6</span><p lang="ar" dir="rtl" style="font-weight:600;font-size:13px;line-height:1.6">٠١٢٣٤٥٦٧٨٩ · <bdi dir="ltr" style="font-family:var(--lat);font-weight:500">0123456789</bdi></p></div>
     </div>
   </div>
   <div class="t-ticks t-foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -1152,16 +1157,16 @@ html.js #cs [data-wipe-x]{clip-path:none}}
   <div class="t-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="t-body">
     <div class="t-sl">
-      <span class="t-mi t-lo" data-scr>System · as used on the identity pages</span>
+      <span class="t-mi t-lo" data-scr>System · scale proposed · rules approved</span>
       <h2 id="ts-h-scale" data-up>Scale &amp; rules.</h2>
-      <p data-up style="--d:100ms">Two extremes and a quiet middle: a giant word, a reading size, a mono label.</p>
+      <p data-up style="--d:100ms">Two extremes and a quiet middle: a giant word, a reading size, a mono label. The scale is a proposal; the six rules come from the approved typography record.</p>
     </div>
     <div class="t-sc" id="ts-sc">
       <div class="t-st"><span class="t-mi t-lo">Micro · Mono 500<br>12 px · +0.06 em</span><span class="t-s t-mi" style="font-size:12px;letter-spacing:.06em;line-height:1.4">The brand owner's lab.</span></div>
-      <div class="t-st"><span class="t-mi t-lo">Body · 400<br>18 px / 1.55</span><span class="t-s" style="font-size:18px;font-weight:400;letter-spacing:0;line-height:1.4">The brand owner's lab.</span></div>
-      <div class="t-st"><span class="t-mi t-lo">Lead · 400<br>26 px / 1.4</span><span class="t-s" style="font-size:26px;font-weight:400;letter-spacing:-.01em;line-height:1.3">The brand owner's lab.</span></div>
-      <div class="t-st"><span class="t-mi t-lo">Head · 600<br>48 – 112 px</span><span class="t-s" style="font-size:clamp(40px,5vw,88px);font-weight:600">Owner's lab.</span></div>
-      <div class="t-st"><span class="t-mi t-lo">Display · 600<br>96 – 380 px</span><span class="t-s" style="font-size:clamp(84px,12vw,220px);font-weight:600;letter-spacing:-.065em">Lab.</span></div>
+      <div class="t-st"><span class="t-mi t-lo">Body · 400<br>18 px / 1.55</span><span class="t-s" style="font-size:18px;font-weight:400;letter-spacing:0;line-height:1.55">The brand owner's lab.</span></div>
+      <div class="t-st"><span class="t-mi t-lo">Lead · 400<br>26 px / 1.4</span><span class="t-s" style="font-size:26px;font-weight:400;letter-spacing:0;line-height:1.4">The brand owner's lab.</span></div>
+      <div class="t-st"><span class="t-mi t-lo">Head · 600<br>40 – 88 px</span><span class="t-s" style="font-size:clamp(40px,5vw,88px);font-weight:600">Owner's lab.</span></div>
+      <div class="t-st"><span class="t-mi t-lo">Display · 600<br>84 – 220 px</span><span class="t-s" style="font-size:clamp(84px,12vw,220px);font-weight:600;letter-spacing:-.065em">Lab.</span></div>
     </div>
     <ol class="t-rules" id="ts-rules">
       <li>Body text keeps tracking at 0. Caps labels open by 0.05 to 0.08 em.</li>
@@ -1173,7 +1178,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
     </ol>
   </div>
   <div class="t-ticks t-foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="t-rail t-g12 t-mi"><span class="t-a">Source · Typography v01 · APR-0185 · APR-0186</span><span class="t-b t-lo"><span class="t-prog">Scale <i></i></span></span><span class="t-c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+  <div class="t-rail t-g12 t-mi"><span class="t-a">Rules · Typography v01 · scale proposed</span><span class="t-b t-lo"><span class="t-prog">Scale <i></i></span></span><span class="t-c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
 </section>
 <div class="t-spacer" aria-hidden="true"></div>
 
@@ -1415,7 +1420,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
   const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),sm=t=>t*t*(3-2*t);
   const NAMES={300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold'},CUT={400:'55',500:'65',700:'75'};
   const sheets=[...R.querySelectorAll('.t-sheet')];
-  const desk=()=>innerWidth>=1100&&!reduce;
+  const desk=()=>innerWidth>1100&&!reduce;
 
   const POOL='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789·/';
   function scramble(el){if(reduce)return;const t=el.textContent;let n=0;const iv=setInterval(()=>{n++;el.textContent=[...t].map((c,i)=>c===' '||i<n*1.6?c:POOL[Math.floor(Math.random()*POOL.length)]).join('');if(n*1.6>=t.length){clearInterval(iv);el.textContent=t;}},28);}
@@ -1452,7 +1457,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
     if(Math.abs(w('"Neue Haas Grotesk Display Pro",monospace')-w('monospace'))<1)R.querySelector('#ts-haas').classList.add('t-fallback');})();
 
   const PAL=[['Lab White','#EDEDEC'],['Stone','#D1CCC4'],['Lab Black','#131313'],['Smoky Amethyst','#342A48'],['Olivine Grey','#CCD5BC'],['Dusty Steel Blue','#7A98B3'],['Rust Brick','#D2512F']];
-  const reg=R.querySelector('#ts-reg');reg.innerHTML=PAL.map(p=>'<li><i style="--c:'+p[1]+'"></i><span>'+p[0]+'</span><span>'+p[1]+'</span></li>').join('');
+  const reg=R.querySelector('#ts-reg');
   const regLi=[...reg.children],moBig=R.querySelector('#ts-mo-big'),moRgb=R.querySelector('#ts-mo-rgb'),moName=R.querySelector('#ts-mo-name'),moQ=R.querySelector('#ts-mo-q');let moK=-1,moIv=0;
   function roll(to){clearInterval(moIv);if(reduce){moBig.textContent=to;return;}let n=0;moIv=setInterval(()=>{n++;moBig.textContent=[...to].map((c,i)=>i===0||i<n-2?c:'0123456789ABCDEF'[Math.floor(Math.random()*16)]).join('');if(n>to.length+2){clearInterval(moIv);moBig.textContent=to;}},34);}
   function setMono(k){if(k===moK)return;moK=k;const h=PAL[k][1];roll(h);moName.textContent=PAL[k][0];moRgb.textContent=[1,3,5].map(i=>parseInt(h.substr(i,2),16)).join(' ');regLi.forEach((li,i)=>li.classList.toggle('t-on',i===k));}
@@ -1468,7 +1473,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
     haas(q){const t=clamp(q*1.1,0,1)*2,sg=Math.min(1,Math.floor(t)),f=t-sg,pos=Math.min(2,sg+sm(clamp((f-.3)/.4,0,1)));strip.style.transform='translateY('+(-pos*1.3).toFixed(4)+'em)';
       const ix=Math.round(pos),cur=['55','65','75'][ix];nhCut.textContent=cur;nhCn.textContent=['Roman','Medium','Bold'][ix];cutN.textContent=cur;cuts.forEach(li=>li.classList.toggle('t-on',li.dataset.w===cur));},
     mono(q){setMono(Math.min(6,Math.floor(q*7)));moQ.textContent=q.toFixed(3);},
-    kufi(q,e){const w=Math.round(400+400*sm(q));kfW.style.fontWeight=w;kfN.textContent=w;const r=sm(clamp(e*1.15,0,1));kfW.style.clipPath='inset(0 0 0 '+((1-r)*100).toFixed(2)+'%)';
+    kufi(q,e){const w=Math.round(400+400*sm(q));kfW.style.fontWeight=w;kfN.textContent=w;const r=sm(clamp(e*1.15,0,1));kfW.style.clipPath=r>=.999?'none':'inset(-40% -5% -40% '+((1-r)*100).toFixed(2)+'%)';
       roles.forEach((d,i)=>{const k=clamp(q*2.4-i*.25,0,1);d.style.transform='translateY('+((1-sm(k))*30).toFixed(1)+'px)';d.style.opacity=(.15+.85*k).toFixed(3);});},
     scale(q,e){scSteps.forEach((d,i)=>{const k=clamp(e*1.4-.25+q*.6-i*.1,0,1);d.style.transform='translateY('+((1-sm(k))*48).toFixed(1)+'px)';d.style.opacity=(.1+.9*k).toFixed(3);});
       rules.forEach((li,i)=>{const k=clamp(e*1.3-.2+q*1.5-i*.12,0,1);li.style.transform='translateX('+((1-sm(k))*-24).toFixed(1)+'px)';li.style.opacity=(.15+.85*k).toFixed(3);});}
@@ -1482,9 +1487,12 @@ html.js #cs [data-wipe-x]{clip-path:none}}
       if(d){const t=o.sp.getBoundingClientRect().top;o.q=clamp((innerHeight-t)/Math.max(1,o.sp.offsetHeight),0,1);}
       else o.q=clamp((innerHeight*.6-r.top)/Math.max(1,r.height*.8),0,1);
       if(o.e>.15)enter(o.s);});
-    st.forEach((o,i)=>{if(d){const nx=st[i+1],p=nx?sm(nx.e):0;o.s.style.transform=p>0?'scale('+(1-.06*p).toFixed(4)+')':'';o.s.style.setProperty('--veil',(p*.6).toFixed(3));
+    const cl=R.querySelector('.t-closing'),clE=cl?clamp((innerHeight-cl.getBoundingClientRect().top)/innerHeight,0,1):0;
+    st.forEach((o,i)=>{if(d){const nx=st[i+1],p=nx?sm(nx.e):sm(clE);o.s.style.transform=p>0?'scale('+(1-.06*p).toFixed(4)+')':'';o.s.style.setProperty('--veil',(p*.6).toFixed(3));
         if(i>0){const rr=(28*(1-sm(o.e))).toFixed(1);o.s.style.borderRadius=rr+'px '+rr+'px 0 0';}}
       if(o.prog)o.prog.style.setProperty('--q',o.q.toFixed(3));o.fx&&o.fx(o.q,o.e);});}
+  R.querySelectorAll('.t-idx a').forEach(a=>a.addEventListener('click',ev=>{if(!desk())return;const t=R.querySelector(a.getAttribute('href'));if(!t)return;const sp=t.nextElementSibling;ev.preventDefault();
+    const y=sp.getBoundingClientRect().top+scrollY-innerHeight+sp.offsetHeight*.8;scrollTo(0,y);}));
   let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(frame);},{passive:true});
   addEventListener('resize',()=>{layout();gW=-1;frame();});
   layout();frame();if(reduce)sheets.forEach(enter);
