@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAR Labs · Type specimen</title>
+<meta name="description" content="SAR Labs type specimen: Geist, Neue Haas Grotesk, Geist Mono and Noto Kufi Arabic, with the screen scale and the type rules. v03.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Noto+Kufi+Arabic:wght@400..800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* SAR Labs type specimen v03. Faces APR-0185/0186, palette APR-0183/0189, rules = Typography/SARLABS_typography_v01_20261130.md.
+   Design = v02 specimen sheets (Diaa V596: "the design looks good"); v03 adds scroll motion (stacked sheets + per-sheet scrubbing) and sheets 03-06.
+   One colour surface per sheet, metadata rails, column ticks, micro data, one giant glyph. No hairlines. */
+:root{--white:#EDEDEC;--stone:#D1CCC4;--black:#131313;--am:#342A48;--am300:#A29DAF;--ol:#CCD5BC;--st:#7A98B3;--ru:#D2512F;--graphite:#2A2929;--iron:#5E5C59;--rule:#B7B7B5;
+  --m:clamp(16px,3.4vw,56px);--g:calc(var(--m)/2);--ease:cubic-bezier(.65,.05,0,1);--snap:cubic-bezier(.4,0,.2,1);
+  --lat:"Geist","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;
+  --haas:"Neue Haas Grotesk Display Pro","Helvetica Neue",Arial,sans-serif;--haast:"Neue Haas Grotesk Text Pro","Helvetica Neue",Arial,sans-serif;
+  --ar:"Noto Kufi Arabic","Geeza Pro",Tahoma,sans-serif}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--black);color:var(--black);font-family:var(--lat);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+:focus-visible{outline:3px solid var(--ru);outline-offset:3px;border-radius:4px}
+.mi{font-family:var(--mono);font-size:11.5px;line-height:1.4;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.lo{color:var(--lo)}
+.mi b{font-weight:500}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+
+/* sheets: one colour surface each; on desktop they pin and the next sheet slides over (stacked specimen book) */
+.sheet{position:relative;min-height:100svh;padding:14px var(--m) 14px;display:flex;flex-direction:column;background:var(--bg);color:var(--fg);overflow:hidden;transform-origin:50% 0;will-change:transform}
+.sheet::after{content:"";position:absolute;inset:0;background:var(--black);opacity:var(--veil,0);pointer-events:none;z-index:9}
+html.stack .sheet{position:sticky;top:0}
+.spacer{height:0}
+.s-white{--bg:var(--white);--fg:var(--black);--lo:var(--iron);--tick:var(--black)}
+.s-am{--bg:var(--am);--fg:var(--white);--lo:var(--am300);--tick:var(--white)}
+.s-stone{--bg:var(--stone);--fg:var(--black);--lo:var(--graphite);--tick:var(--black)}
+.s-black{--bg:var(--black);--fg:var(--white);--lo:var(--rule);--tick:var(--white)}
+.s-ol{--bg:var(--ol);--fg:var(--black);--lo:var(--graphite);--tick:var(--black)}
+.rail{align-items:start;min-height:22px}
+.rail .a{grid-column:1/5}.rail .b{grid-column:5/9}.rail .c{grid-column:9/13;text-align:right}
+.rail .id{display:flex;align-items:center;gap:8px}.rail .id svg{height:14px;width:auto}
+.rail .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ru);margin-right:8px;vertical-align:1px}
+.ticks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);margin-top:8px;height:7px}
+.ticks i{position:relative}
+.ticks i::before{content:"";position:absolute;left:0;top:0;width:2px;height:7px;background:var(--tick);transform-origin:top;transition:transform .6s var(--ease)}
+.ticks i:last-child::after{content:"";position:absolute;right:0;top:0;width:2px;height:7px;background:var(--tick)}
+.ticks.foot{margin:0 0 8px}
+.body{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:clamp(14px,2.4vh,28px);padding-block:clamp(16px,3vh,48px)}
+.prog{display:inline-flex;align-items:center;gap:8px}
+.prog i{display:block;width:64px;height:6px;border-radius:999px;background:color-mix(in srgb,var(--fg) 18%,transparent);overflow:hidden;position:relative}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--fg);transform-origin:left;transform:scaleX(var(--q,0))}
+
+/* 01 cover */
+.cv-h{grid-column:1/7;align-self:start}
+.cv-h .mi{display:block;margin-bottom:22px}
+.cv-h h1{font-size:clamp(48px,5.6vw,100px);font-weight:500;letter-spacing:-.045em;line-height:.94}
+.cv-h p{margin-top:22px;font-size:16px;line-height:1.5;max-width:40ch;color:var(--graphite)}
+.idx{grid-column:8/13;align-self:start;display:flex;flex-direction:column;gap:4px}
+.idx .mi.lo{margin-bottom:12px}
+.idx a{display:grid;grid-template-columns:3.2ch 1fr auto 3ch;align-items:baseline;gap:14px;min-height:44px;padding:8px 0}
+.idx .nm{justify-self:start;text-align:left;font-size:clamp(19px,1.5vw,24px);letter-spacing:-.015em;line-height:1.1;transition:transform .5s var(--ease)}
+.idx a:hover .nm,.idx a:focus-visible .nm{transform:translateX(10px)}
+.idx .pg{text-align:right}
+.lineup{grid-column:1/13;align-self:end;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--g)}
+.lu{position:relative;cursor:ew-resize;min-width:0;display:grid;grid-template-rows:1fr auto;align-items:end}
+.lu .gx{display:block;font-size:clamp(96px,14.5vw,270px);line-height:.86;letter-spacing:-.05em;white-space:nowrap;padding-bottom:.12em}
+.lu .mono{font-family:var(--mono);letter-spacing:-.06em}
+.lu .haas{font-family:var(--haas)}
+.lu .ar{font-family:var(--ar);letter-spacing:0;line-height:1.25;padding-bottom:.02em;text-align:left}
+.lu .cap{display:flex;justify-content:space-between;gap:10px;padding-top:12px}
+.lu .cap b{font-weight:500}
+
+/* shared sheet left column */
+.sl{grid-column:1/4;align-self:start;display:flex;flex-direction:column;gap:clamp(12px,2.2vh,22px)}
+.sl h2{font-size:clamp(52px,5.8vw,104px);font-weight:500;letter-spacing:-.05em;line-height:.88}
+.sl p{font-size:15px;line-height:1.5;max-width:30ch}
+.wl li{display:grid;grid-template-columns:4.2ch auto 8px;justify-content:start;align-items:center;gap:12px;min-height:36px}
+.wl .t{font-size:clamp(20px,1.7vw,26px);letter-spacing:-.02em;line-height:1}
+.wl .mk{width:8px;height:8px;border-radius:50%;background:var(--ru);transform:scale(0);transition:transform .35s var(--ease)}
+.wl li.on .mk{transform:scale(1)}
+
+/* 02 Geist */
+.gs-g{grid-column:4/10;position:relative;min-height:min(46svh,520px)}
+.gs-g canvas{position:absolute;inset:0;width:100%;height:100%}
+html:not(.js) .mk-l,html:not(.js) .rd{display:none}
+.gs-fb{display:none}html:not(.js) .gs-fb{display:block;font-size:clamp(120px,16vw,300px);font-weight:600;letter-spacing:-.05em;line-height:1}
+.mk-l{position:absolute;left:0;display:flex;align-items:center;gap:8px;transform:translateY(-50%)}
+.mk-l::before{content:"";width:14px;height:2px;background:var(--fg)}
+.rd{position:absolute;right:0;top:0;text-align:right;display:flex;flex-direction:column;gap:4px}
+.rd b{font-family:var(--lat);font-size:28px;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums;text-transform:none}
+.sr{grid-column:10/13;align-self:start;display:flex;flex-direction:column;gap:clamp(10px,1.8vh,20px)}
+.sr .blk{display:flex;flex-direction:column;gap:6px}
+.set{font-size:17px;line-height:1.45;word-break:break-all;letter-spacing:.01em}
+.set span{display:inline-block;will-change:transform}
+.wf{grid-column:4/13;align-self:start;display:flex;align-items:baseline;gap:clamp(20px,2.4vw,40px);flex-wrap:wrap}
+.wf div{display:flex;flex-direction:column;gap:8px;min-width:0;will-change:transform}
+.wf p{white-space:nowrap;letter-spacing:0}
+.wf-k{grid-column:1/4;align-self:start;padding-top:2px}
+
+/* 03 Neue Haas: three cuts stacked, scroll wipes 55 -> 65 -> 75 */
+.nh-g{grid-column:4/13;align-self:center;display:flex;align-items:flex-end;gap:clamp(16px,2vw,32px);min-width:0}
+.nh-win{font-size:clamp(120px,18vw,340px);height:1.3em;overflow:hidden;flex:none}
+.nh-strip{display:flex;flex-direction:column;will-change:transform}
+.cut{display:block;height:1.3em;line-height:1.3em;font-family:var(--haas);letter-spacing:-.05em;white-space:nowrap}
+.c55{font-weight:400}.c65{font-weight:500}.c75{font-weight:700}
+.nh-tag{display:flex;flex-direction:column;gap:6px;padding-bottom:clamp(20px,3vw,52px)}
+.nh-tag b{font-family:var(--haas);font-size:clamp(40px,4vw,72px);font-weight:500;letter-spacing:-.04em;line-height:.9;text-transform:none;font-variant-numeric:tabular-nums}
+.nh-t{grid-column:4/13;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--g);align-items:start}
+.nh-t .k{grid-column:1/3}
+.nh-t .tx{grid-column:3/7;font-family:var(--haast);font-size:15px;line-height:1.45;max-width:46ch}
+.nh-t .tx2{grid-column:7/10;font-family:var(--haast);font-weight:700;font-size:26px;line-height:1.08;letter-spacing:-.02em}
+.nh-note{display:none}
+.fallback .nh-note{display:block}
+
+/* 04 Geist Mono: the hex reading rolls through the palette */
+.mo-g{grid-column:4/10;align-self:center;display:flex;flex-direction:column;gap:18px}
+.mo-big{font-family:var(--mono);font-weight:500;font-size:clamp(72px,10.4vw,196px);letter-spacing:-.05em;line-height:.9;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mo-sub{display:flex;gap:28px;flex-wrap:wrap}
+.reg{grid-column:10/13;align-self:center;display:flex;flex-direction:column;gap:2px}
+.reg li{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:12px;padding:9px 12px;border-radius:12px;transition:background .45s var(--snap),color .45s var(--snap)}
+.reg li i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #2A2929}
+.reg li.on{background:var(--white);color:var(--black)}
+.reg li.on i{box-shadow:0 0 0 2px var(--stone)}
+.tab{grid-column:4/13;display:flex;gap:clamp(24px,4vw,72px);flex-wrap:wrap;align-items:end}
+.tab .col{font-family:var(--mono);font-size:20px;line-height:1.5;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:0}
+
+/* 05 Noto Kufi: mirrored sheet, right to left */
+.s-ol .body{direction:rtl}
+.s-ol .sl{grid-column:1/4}
+.s-ol .sl h2{font-family:var(--ar);font-weight:800;letter-spacing:0;line-height:1.15;font-size:clamp(48px,5vw,92px)}
+.s-ol .sl p{font-family:var(--ar);font-size:18px;line-height:1.9}
+.s-ol .sl p.mi{font-family:var(--mono);font-size:11.5px;line-height:1.4}
+.kf-g{grid-column:4/13;align-self:center;position:relative}
+.kf-g .w{display:block;font-family:var(--ar);font-size:clamp(64px,14vw,280px);line-height:1.15;letter-spacing:0;white-space:nowrap}
+.roles{grid-column:4/13;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--g);row-gap:20px;align-items:end}
+.roles div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.roles p{font-family:var(--ar)}
+.kf-set{font-family:var(--ar);font-size:22px;line-height:1.8;word-break:normal;letter-spacing:0}
+
+/* 06 scale and rules */
+.sc{grid-column:4/10;align-self:end;display:flex;flex-direction:column;gap:18px}
+.st{display:grid;grid-template-columns:12ch 1fr;align-items:baseline;gap:16px;will-change:transform,opacity}
+.st .s{letter-spacing:-.04em;line-height:.9;white-space:nowrap;overflow:hidden;font-weight:500}
+.rules{grid-column:10/13;align-self:start;display:flex;flex-direction:column;gap:14px;counter-reset:r}
+.rules li{display:grid;grid-template-columns:3ch 1fr;gap:10px;font-size:14px;line-height:1.45;will-change:transform,opacity}
+.rules li::before{counter-increment:r;content:counter(r,decimal-leading-zero);font-family:var(--mono);font-size:11.5px;font-weight:500;color:var(--iron);padding-top:2px}
+
+.closing{position:relative;z-index:20;background:var(--black);color:var(--white);padding:clamp(64px,10vw,160px) var(--m) 28px;display:flex;flex-direction:column;gap:clamp(48px,8vw,120px)}
+.closing h2{font-size:clamp(56px,9vw,170px);font-weight:500;letter-spacing:-.055em;line-height:.88}
+.closing .rail{color:var(--rule)}
+
+/* entry motion */
+html.js .sheet:not(.in) .ticks i::before{transform:scaleY(0)}
+.ticks i:nth-child(2)::before{transition-delay:40ms}.ticks i:nth-child(3)::before{transition-delay:80ms}.ticks i:nth-child(4)::before{transition-delay:120ms}.ticks i:nth-child(5)::before{transition-delay:160ms}.ticks i:nth-child(6)::before{transition-delay:200ms}.ticks i:nth-child(7)::before{transition-delay:240ms}.ticks i:nth-child(8)::before{transition-delay:280ms}.ticks i:nth-child(9)::before{transition-delay:320ms}.ticks i:nth-child(10)::before{transition-delay:360ms}.ticks i:nth-child(11)::before{transition-delay:400ms}.ticks i:nth-child(12)::before{transition-delay:440ms}
+html.js [data-up]{opacity:0;transform:translateY(24px);transition:opacity .9s var(--snap),transform 1.1s var(--ease);transition-delay:var(--d,0ms)}
+html.js .in [data-up]{opacity:1;transform:none}
+html.js #cover .lu .gx{clip-path:inset(-40% -10% 100% -10%);transform:translateY(18%);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0ms)}
+html.js #cover.in .lu .gx{clip-path:inset(-40% -10% -40% -10%);transform:none}
+
+@media (max-width:1100px){
+  .cv-h,.idx,.sl,.s-ol .sl{grid-column:1/13}
+  .lineup{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  .gs-g{grid-column:1/13;min-height:52svh}.sr,.wf,.wf-k,.nh-g,.nh-t,.mo-g,.reg,.tab,.kf-g,.roles,.sc,.rules{grid-column:1/13}
+  .nh-t{grid-template-columns:1fr;row-gap:14px}.nh-t .k,.nh-t .tx,.nh-t .tx2{grid-column:1/-1}
+  .roles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  .wf p{white-space:normal}
+  .rail .b{display:none}.rail .a{grid-column:1/8}.rail .c{grid-column:8/13}
+  .idx a{grid-template-columns:3ch 1fr 3ch}.idx .rl{display:none}
+  .lu .gx{font-size:clamp(84px,30vw,150px)}
+  .roles{grid-template-columns:1fr}
+  .st{grid-template-columns:1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  html.js .sheet .ticks i::before,html.js [data-up],html.js #cover .lu .gx,.idx .nm,.wl .mk,.reg li{transition:none!important;transform:none!important;opacity:1!important;clip-path:none!important}
+}
+</style>
+<style>
+.snv{position:fixed;left:50%;bottom:16px;z-index:60;transform:translate(-50%,0);display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;
+  background:#131313;box-shadow:0 0 0 1.5px rgba(237,237,236,.16);transition:transform .6s cubic-bezier(.65,.05,0,1),opacity .4s;font-family:"Geist Mono",ui-monospace,Menlo,monospace}
+.snv.hide{transform:translate(-50%,calc(100% + 32px));opacity:0}
+.snv a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;color:#EDEDEC;text-decoration:none;font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;transition:background .35s,color .35s}
+.snv a i{font-style:normal;color:#B7B7B5}
+.snv a:hover{background:#2A2929}
+.snv a[aria-current="page"]{background:#EDEDEC;color:#131313}
+.snv a[aria-current="page"] i{color:#5E5C59}
+.snv a:focus-visible{outline:3px solid #D2512F;outline-offset:2px}
+@media (max-width:480px){.snv a{padding:0 12px}.snv a i{display:none}}
+@media (prefers-reduced-motion:reduce){.snv{transition:none}}
+</style></head>
+<body>
+<main id="book">
+
+<!-- 01 cover -->
+<section class="sheet s-white" id="cover" aria-labelledby="h1">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#131313" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(00) Contents</span><span class="c">Sheet 01 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="cv-h"><span class="mi lo" data-scr>Identity · Typography · APR-0185 / APR-0186</span><h1 id="h1" data-up>Type specimen</h1><p data-up style="--d:120ms">Four faces, one job each. Geist on screen, Neue Haas Grotesk on paper, Geist Mono for data, Noto Kufi Arabic in Arabic.</p></div>
+    <nav class="idx" aria-label="Sheets">
+      <span class="mi lo" data-scr>Index · face · role · sheet</span>
+      <a href="#geist" data-up style="--d:80ms"><span class="mi">01</span><span class="nm" style="font-weight:500">Geist</span><span class="mi lo rl">Screen</span><span class="mi pg">02</span></a>
+      <a href="#haas" data-up style="--d:140ms"><span class="mi">02</span><span class="nm" style="font-family:var(--haas);font-weight:500">Neue Haas Grotesk</span><span class="mi lo rl">Print</span><span class="mi pg">03</span></a>
+      <a href="#mono" data-up style="--d:200ms"><span class="mi">03</span><span class="nm" style="font-family:var(--mono);letter-spacing:-.03em">Geist Mono</span><span class="mi lo rl">Data</span><span class="mi pg">04</span></a>
+      <a href="#kufi" data-up style="--d:260ms"><span class="mi">04</span><span class="nm" style="font-family:var(--ar);font-weight:600;letter-spacing:0" lang="ar" dir="rtl">نوتو كوفي</span><span class="mi lo rl">Arabic</span><span class="mi pg">05</span></a>
+      <a href="#scale" data-up style="--d:320ms"><span class="mi">05</span><span class="nm">Scale &amp; rules</span><span class="mi lo rl">System</span><span class="mi pg">06</span></a>
+    </nav>
+    <div class="lineup" id="lineup">
+      <div class="lu" data-ws="300,700" data-def="600" data-cont><span class="gx" aria-hidden="true">Aa</span><div class="cap mi"><b>Geist</b><span class="lo" data-rd>600</span></div></div>
+      <div class="lu" data-ws="400,500,700" data-def="500"><span class="gx haas" aria-hidden="true" style="--d:90ms">Aa</span><div class="cap mi"><b>Neue Haas</b><span class="lo" data-rd data-cut>65</span></div></div>
+      <div class="lu" data-ws="400,500" data-def="400"><span class="gx mono" aria-hidden="true" style="--d:180ms">01</span><div class="cap mi"><b>Geist Mono</b><span class="lo" data-rd>400</span></div></div>
+      <div class="lu" data-ws="400,800" data-def="700" data-cont><span class="gx ar" aria-hidden="true" lang="ar" dir="rtl" style="--d:270ms">أب</span><div class="cap mi"><b>Noto Kufi Arabic</b><span class="lo" data-rd>700</span></div></div>
+    </div>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">Type specimen by Diaa Studio</span><span class="b lo"><span class="prog">Scroll <i></i></span></span><span class="c"><span class="dot" aria-hidden="true"></span><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<!-- 02 Geist -->
+<section class="sheet s-am" id="geist" aria-labelledby="h-geist">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#EDEDEC" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(01) Geist · screen face</span><span class="c">Sheet 02 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="sl">
+      <span class="mi lo" data-scr>Primary · screen · display + text</span>
+      <h2 id="h-geist" data-up>Geist</h2>
+      <p data-up style="--d:100ms">Everything on screen: headlines, text, interface. One variable file, five named stops.</p>
+      <ul class="wl" id="wl" data-up style="--d:180ms">
+        <li data-w="300"><span class="mi lo">300</span><span class="t" style="font-weight:300">Light</span><i class="mk"></i></li>
+        <li data-w="400"><span class="mi lo">400</span><span class="t" style="font-weight:400">Regular</span><i class="mk"></i></li>
+        <li data-w="500"><span class="mi lo">500</span><span class="t" style="font-weight:500">Medium</span><i class="mk"></i></li>
+        <li data-w="600"><span class="mi lo">600</span><span class="t" style="font-weight:600">SemiBold</span><i class="mk"></i></li>
+        <li data-w="700"><span class="mi lo">700</span><span class="t" style="font-weight:700">Bold</span><i class="mk"></i></li>
+      </ul>
+    </div>
+    <div class="gs-g" id="gs-g" role="img" aria-label="Geist specimen Aa on its cap, x-height, baseline and descender">
+      <canvas id="gs-cv" aria-hidden="true"></canvas><span class="gs-fb" aria-hidden="true">Aa</span>
+      <span class="mk-l mi" data-m="cap">Cap <span class="lo">—</span></span>
+      <span class="mk-l mi" data-m="x">x-height <span class="lo">—</span></span>
+      <span class="mk-l mi" data-m="base">Baseline <span class="lo">0.00</span></span>
+      <span class="mk-l mi" data-m="desc">Descender <span class="lo">—</span></span>
+      <div class="rd mi"><span class="lo">wght · scroll</span><b id="gs-n">300</b><span class="lo" id="gs-name">Light</span></div>
+    </div>
+    <div class="sr">
+      <div class="blk"><span class="mi lo" data-scr>Uppercase</span><p class="set" data-set>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p></div>
+      <div class="blk"><span class="mi lo" data-scr>Lowercase</span><p class="set" data-set>abcdefghijklmnopqrstuvwxyz</p></div>
+      <div class="blk"><span class="mi lo" data-scr>Figures</span><p class="set" data-set>0123456789</p></div>
+      <div class="blk"><span class="mi lo" data-scr>Marks</span><p class="set" data-set>&amp;@#%?!.,:;()®·—</p></div>
+      <div class="blk"><span class="mi lo" data-scr>Licence</span><p class="mi">Vercel · SIL OFL 1.1 · web, apps, print, video</p></div>
+    </div>
+    <div class="wf-k mi lo" data-scr>Sizes on screen · proposed · px / line</div>
+    <div class="wf" id="wf">
+      <div><span class="mi lo">14 / 1.5 · 400</span><p style="font-size:14px;line-height:1.5">The brand owner's lab.</p></div>
+      <div><span class="mi lo">20 / 1.4 · 400</span><p style="font-size:20px;line-height:1.4">The brand owner's lab.</p></div>
+      <div><span class="mi lo">32 / 1.1 · 500</span><p style="font-size:32px;line-height:1.1;font-weight:500;letter-spacing:-.02em">The brand owner's lab.</p></div>
+      <div><span class="mi lo">48 / 1.0 · 500</span><p style="font-size:48px;line-height:1;font-weight:500;letter-spacing:-.04em">The brand owner's lab.</p></div>
+    </div>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">Geist · variable wght 300–700</span><span class="b lo"><span class="prog">Measured from the glyph <i></i></span></span><span class="c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<!-- 03 Neue Haas -->
+<section class="sheet s-stone" id="haas" aria-labelledby="h-haas">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#131313" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(02) Neue Haas Grotesk · print face</span><span class="c">Sheet 03 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="sl">
+      <span class="mi lo" data-scr>Print · decks · documents · stationery</span>
+      <h2 id="h-haas" data-up style="font-family:var(--haas)">Neue Haas Grotesk</h2>
+      <p data-up style="--d:100ms">On paper. Display Pro for headlines, Text Pro for reading sizes, both activated through Adobe Fonts.</p>
+      <ul class="wl" id="cuts" data-up style="--d:180ms">
+        <li data-w="55"><span class="mi lo">55</span><span class="t" style="font-family:var(--haas);font-weight:400">Roman</span><i class="mk"></i></li>
+        <li data-w="65"><span class="mi lo">65</span><span class="t" style="font-family:var(--haas);font-weight:500">Medium</span><i class="mk"></i></li>
+        <li data-w="75"><span class="mi lo">75</span><span class="t" style="font-family:var(--haas);font-weight:700">Bold</span><i class="mk"></i></li>
+      </ul>
+      <p class="mi nh-note">Not active on this device: Helvetica Neue stands in.</p>
+    </div>
+    <div class="nh-g" id="nh-g" aria-hidden="true">
+      <div class="nh-win"><div class="nh-strip" id="nh-strip"><span class="cut c55">Rag</span><span class="cut c65">Rag</span><span class="cut c75">Rag</span></div></div>
+      <div class="nh-tag mi"><span class="lo">Cut</span><b id="nh-cut">55</b><span id="nh-cn">Roman</span></div>
+    </div>
+    <div class="nh-t">
+      <span class="k mi lo" data-scr>Text Pro 55 · 75 · specimen setting</span>
+      <p class="tx" data-up>We run brands of our own, and for years we have also made products for other brands. Building our own taught us where brand owners get stuck.</p>
+      <p class="tx2" data-up style="--d:120ms">We build yours the way we build ours.</p>
+    </div>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">Monotype · via Adobe Fonts · never self-hosted</span><span class="b lo"><span class="prog">Cut <b id="cut-n">55</b> <i></i></span></span><span class="c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<!-- 04 Geist Mono -->
+<section class="sheet s-black" id="mono" aria-labelledby="h-mono">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#EDEDEC" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(03) Geist Mono · data face</span><span class="c">Sheet 04 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="sl">
+      <span class="mi lo" data-scr>Screen · data · labels · micro text</span>
+      <h2 id="h-mono" data-up style="font-family:var(--mono);letter-spacing:-.06em">Geist Mono</h2>
+      <p data-up style="--d:100ms">Codes, values and the small labels. Every figure is the same width, so columns stay straight.</p>
+      <ul class="wl" data-up style="--d:180ms">
+        <li class="on"><span class="mi lo">400</span><span class="t" style="font-family:var(--mono);font-weight:400">Regular</span><i class="mk"></i></li>
+        <li><span class="mi lo">500</span><span class="t" style="font-family:var(--mono);font-weight:500">Medium</span><i class="mk"></i></li>
+      </ul>
+    </div>
+    <div class="mo-g" aria-live="off">
+      <span class="mi lo" data-scr>Reading · scroll through the palette</span>
+      <div class="mo-big" id="mo-big">#EDEDEC</div>
+      <div class="mo-sub mi"><span>RGB <b id="mo-rgb">237 237 236</b></span><span class="lo" id="mo-name">Lab White</span><span class="lo">Q <b id="mo-q">0.000</b></span></div>
+    </div>
+    <ul class="reg mi" id="reg"><li><i style="--c:#EDEDEC"></i><span>Lab White</span><span>#EDEDEC</span></li><li><i style="--c:#D1CCC4"></i><span>Stone</span><span>#D1CCC4</span></li><li><i style="--c:#131313"></i><span>Lab Black</span><span>#131313</span></li><li><i style="--c:#342A48"></i><span>Smoky Amethyst</span><span>#342A48</span></li><li><i style="--c:#CCD5BC"></i><span>Olivine Grey</span><span>#CCD5BC</span></li><li><i style="--c:#7A98B3"></i><span>Dusty Steel Blue</span><span>#7A98B3</span></li><li><i style="--c:#D2512F"></i><span>Rust Brick</span><span>#D2512F</span></li></ul>
+    <div class="tab" aria-label="Tabular figures">
+      <span class="mi lo" data-scr>Tabular figures</span>
+      <p class="col">1,111.11<br>8,808.08<br>0,040.50</p>
+      <p class="col">t = 1.000<br>r = 1.618<br>a = 45.000</p>
+      <p class="col">06b · 7<br>APR-0189<br>APR-0185</p>
+    </div>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">Geist Mono · Vercel · SIL OFL 1.1</span><span class="b lo"><span class="prog">Register <i></i></span></span><span class="c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<!-- 05 Noto Kufi Arabic -->
+<section class="sheet s-ol" id="kufi" aria-labelledby="h-kufi">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#131313" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(04) Noto Kufi Arabic · right to left</span><span class="c">Sheet 05 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="sl">
+      <span class="mi lo" dir="ltr" data-scr>Arabic · print and screen</span>
+      <h2 id="h-kufi" lang="ar" dir="rtl" data-up>نوتو كوفي</h2>
+      <p dir="ltr" data-up style="--d:100ms;font-family:var(--lat);font-size:15px;line-height:1.5">The Arabic face for print and screen, set right to left.</p>
+      <p class="mi lo" dir="ltr" data-up style="--d:160ms">Noto Kufi Arabic · Google Fonts · SIL OFL 1.1 · variable</p>
+    </div>
+    <div class="kf-g" aria-hidden="true"><span class="w" id="kf-w" lang="ar" dir="rtl">أبجد هوز</span></div>
+    <div class="roles" id="roles">
+      <div><span class="mi lo" dir="ltr">Display · 800 · 1.15</span><p lang="ar" dir="rtl" style="font-weight:800;font-size:34px;line-height:1.15">أبجد هوز</p></div>
+      <div><span class="mi lo" dir="ltr">Heading · 700 · 1.3</span><p lang="ar" dir="rtl" style="font-weight:700;font-size:24px;line-height:1.3">حطي كلمن</p></div>
+      <div><span class="mi lo" dir="ltr">Body · 400 · 18 / 1.9</span><p lang="ar" dir="rtl" style="font-weight:400;font-size:18px;line-height:1.9">سعفص قرشت ثخذ ضظغ</p></div>
+      <div><span class="mi lo" dir="ltr">Details · 600 · 13 / 1.6</span><p lang="ar" dir="rtl" style="font-weight:600;font-size:13px;line-height:1.6">٠١٢٣٤٥٦٧٨٩ · <bdi dir="ltr" style="font-family:var(--lat);font-weight:500">0123456789</bdi></p></div>
+    </div>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">RTL · no letter-spacing · no uppercase</span><span class="b lo"><span class="prog">wght <b id="kf-n">400</b> <i></i></span></span><span class="c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<!-- 06 scale and rules -->
+<section class="sheet s-white" id="scale" aria-labelledby="h-scale">
+  <div class="rail g12 mi"><span class="a id"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="348.258 255.633 145.374 84.010" width="145.374" height="84.010"><path fill="#131313" fill-rule="nonzero" d="M458.516 255.633 L439.730 274.418 L426.427 261.114 C423.400 258.087 418.491 258.087 415.464 261.114 L397.725 278.853 L415.216 296.344 C415.931 297.059 415.931 298.218 415.216 298.932 L407.642 306.507 C404.613 309.535 399.706 309.535 396.678 306.507 L369.023 278.853 L351.285 296.591 C348.258 299.619 348.258 304.527 351.285 307.554 L383.375 339.643 L402.160 320.858 L415.464 334.162 C418.491 337.189 423.400 337.189 426.427 334.162 L444.164 316.423 L426.673 298.932 C425.958 298.218 425.958 297.059 426.673 296.344 L434.249 288.769 C437.276 285.742 442.185 285.742 445.212 288.769 L472.867 316.423 L490.604 298.685 C493.632 295.658 493.632 290.749 490.604 287.722 L458.516 255.633"/></svg>SAR Labs® Type specimen</span><span class="b">(05) Scale &amp; rules</span><span class="c">Sheet 06 / 06 · v03</span></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="body">
+    <div class="sl">
+      <span class="mi lo" data-scr>System · scale proposed · rules approved</span>
+      <h2 id="h-scale" data-up>Scale &amp; rules.</h2>
+      <p data-up style="--d:100ms">Two extremes and a quiet middle: a giant word, a reading size, a mono label. The scale is a proposal; the six rules come from the approved typography record.</p>
+    </div>
+    <div class="sc" id="sc">
+      <div class="st"><span class="mi lo">Micro · Mono 500<br>12 px · +0.06 em</span><span class="s mi" style="font-size:12px;letter-spacing:.06em;line-height:1.4">The brand owner's lab.</span></div>
+      <div class="st"><span class="mi lo">Body · 400<br>18 px / 1.55</span><span class="s" style="font-size:18px;font-weight:400;letter-spacing:0;line-height:1.55">The brand owner's lab.</span></div>
+      <div class="st"><span class="mi lo">Lead · 400<br>26 px / 1.4</span><span class="s" style="font-size:26px;font-weight:400;letter-spacing:0;line-height:1.4">The brand owner's lab.</span></div>
+      <div class="st"><span class="mi lo">Head · 600<br>40 – 88 px</span><span class="s" style="font-size:clamp(40px,5vw,88px);font-weight:600">Owner's lab.</span></div>
+      <div class="st"><span class="mi lo">Display · 600<br>84 – 220 px</span><span class="s" style="font-size:clamp(84px,12vw,220px);font-weight:600;letter-spacing:-.065em">Lab.</span></div>
+    </div>
+    <ol class="rules" id="rules">
+      <li>Body text keeps tracking at 0. Caps labels open by 0.05 to 0.08 em.</li>
+      <li>Screen: Geist and Geist Mono. Paper: Neue Haas Grotesk through Adobe Fonts.</li>
+      <li>Neue Haas is never self-hosted. On the web: Geist, or an Adobe Fonts web project.</li>
+      <li>Arabic: Noto Kufi Arabic, right to left, no letter-spacing, no uppercase.</li>
+      <li>Latin words inside Arabic lines: Geist (Neue Haas in print), isolated with &lt;bdi&gt;.</li>
+      <li>Fallbacks: Geist → Helvetica Neue → Arial · Geist Mono → ui-monospace.</li>
+    </ol>
+  </div>
+  <div class="ticks foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rail g12 mi"><span class="a">Rules · Typography v01 · scale proposed</span><span class="b lo"><span class="prog">Scale <i></i></span></span><span class="c"><span data-xy>X 0.000 · Y 0.000</span></span></div>
+</section>
+<div class="spacer" aria-hidden="true"></div>
+
+<section class="closing" aria-label="Closing">
+  <h2>Four faces.<br>One lab.</h2>
+  <div class="rail g12 mi"><span class="a">SAR Labs® Type specimen · v03</span><span class="b">Geist · Neue Haas · Geist Mono · Noto Kufi</span><span class="c">End</span></div>
+</section>
+</main>
+
+<script>
+(function(){
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),sm=t=>t*t*(3-2*t);
+  const NAMES={300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold'},CUT={400:'55',500:'65',700:'75'};
+  const sheets=[...document.querySelectorAll('.sheet')];
+  const desk=()=>innerWidth>1100&&!reduce;
+
+  // micro labels resolve from scrambled characters
+  const POOL='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789·/';
+  function scramble(el){if(reduce)return;const t=el.textContent;let n=0;const iv=setInterval(()=>{n++;el.textContent=[...t].map((c,i)=>c===' '||i<n*1.6?c:POOL[Math.floor(Math.random()*POOL.length)]).join('');if(n*1.6>=t.length){clearInterval(iv);el.textContent=t;}},28);}
+  document.querySelectorAll('[data-set]').forEach(p=>{const t=p.textContent;p.setAttribute('aria-label',t);p.innerHTML=[...t].map(c=>'<span>'+c.replace('&','&amp;')+'</span>').join('');});
+  function enter(s){if(s.classList.contains('in'))return;s.classList.add('in');s.querySelectorAll('[data-scr]').forEach((e,i)=>setTimeout(()=>scramble(e),120+i*60));s.dispatchEvent(new Event('entered'));}
+
+  // live coordinates in each foot rail
+  sheets.forEach(s=>{const xy=s.querySelector('[data-xy]');s.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect();xy.textContent='X '+((e.clientX-r.left)/r.width).toFixed(3)+' · Y '+((e.clientY-r.top)/r.height).toFixed(3);});});
+
+  // cover lineup: pointer runs each glyph's weight; scroll pushes all of them to their heaviest
+  let coverQ=0;
+  const lus=[...document.querySelectorAll('.lu')].map((lu,i)=>{const ws=lu.dataset.ws.split(',').map(Number),gx=lu.querySelector('.gx'),rd=lu.querySelector('[data-rd]');
+    const o={lu,gx,rd,ws,lo:ws[0],hi:ws[ws.length-1],def:+lu.dataset.def,cont:lu.hasAttribute('data-cont'),cut:rd.hasAttribute('data-cut'),i};o.cur=o.tgt=o.def;return o;});
+  const near=(ws,w)=>ws.reduce((a,b)=>Math.abs(b-w)<Math.abs(a-w)?b:a);
+  function paintLu(o){const w=o.cur+(o.hi-o.cur)*coverQ,v=o.cont?Math.round(w):near(o.ws,w);o.gx.style.fontWeight=v;o.rd.textContent=o.cut?CUT[v]:v;
+    o.gx.style.transform=desk()&&coverQ?'translate3d('+((o.i-1.5)*coverQ*-3).toFixed(2)+'vw,'+(-coverQ*6).toFixed(2)+'vh,0)':'';}
+  lus.forEach(o=>{o.lu.addEventListener('pointermove',e=>{const r=o.lu.getBoundingClientRect();o.tgt=o.lo+(o.hi-o.lo)*clamp((e.clientX-r.left)/r.width,0,1);});o.lu.addEventListener('pointerleave',()=>{o.tgt=o.def;});paintLu(o);});
+  (function loop(){lus.forEach(o=>{if(Math.abs(o.tgt-o.cur)>.4){o.cur+=(o.tgt-o.cur)*.1;paintLu(o);}});requestAnimationFrame(loop);})();
+  document.getElementById('cover').addEventListener('entered',()=>{if(reduce)return;lus.forEach(o=>{o.cur=o.lo;paintLu(o);setTimeout(()=>{o.tgt=o.def;o.cur=o.lo+.5;},650+o.i*90);});});
+
+  // Geist: canvas glyph with measured metric markers
+  const gz=document.getElementById('gs-g'),gcv=document.getElementById('gs-cv'),gn=document.getElementById('gs-n'),gname=document.getElementById('gs-name'),wl=[...document.querySelectorAll('#wl li')];
+  const marks={};gz.querySelectorAll('[data-m]').forEach(m=>marks[m.dataset.m]=m);let gW=-1;
+  function drawGeist(w){w=Math.round(w);if(w===gW)return;gW=w;const dpr=Math.min(2,devicePixelRatio||1),W=gz.clientWidth,H=gz.clientHeight;if(!W||!H)return;
+    if(gcv.width!==Math.round(W*dpr)||gcv.height!==Math.round(H*dpr)){gcv.width=Math.round(W*dpr);gcv.height=Math.round(H*dpr);}
+    const x=gcv.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+    const narrow=W<700,mw=narrow?.56:.78,cx=narrow?.66:.54;let fs=H*.8;x.font=w+' '+fs+'px Geist';const tw=x.measureText('Aa').width;if(tw>W*mw){fs*=W*mw/tw;x.font=w+' '+fs+'px Geist';}
+    const cap=x.measureText('H').actualBoundingBoxAscent,xh=x.measureText('x').actualBoundingBoxAscent,de=x.measureText('gjpqy').actualBoundingBoxDescent,base=H*.5+cap*.5-de*.1;
+    x.fillStyle='#EDEDEC';x.textAlign='center';x.fillText('Aa',W*cx,base);
+    const pos={cap:base-cap,x:base-xh,base:base,desc:base+de};Object.keys(pos).forEach(k=>marks[k].style.top=pos[k].toFixed(1)+'px');
+    marks.cap.querySelector('.lo').textContent=(cap/fs).toFixed(2);marks.x.querySelector('.lo').textContent=(xh/fs).toFixed(2);marks.desc.querySelector('.lo').textContent=(de/fs).toFixed(2);
+    gn.textContent=w;const nw=Math.round(w/100)*100;gname.textContent=NAMES[nw];wl.forEach(li=>li.classList.toggle('on',+li.dataset.w===nw));}
+  const gSet=[...document.querySelectorAll('#geist .set span')],wf=[...document.querySelectorAll('#wf > div')];
+
+  // Neue Haas cuts
+  const strip=document.getElementById('nh-strip'),nhCut=document.getElementById('nh-cut'),nhCn=document.getElementById('nh-cn'),cutN=document.getElementById('cut-n'),cuts=[...document.querySelectorAll('#cuts li')];
+  (function(){const c=document.createElement('canvas').getContext('2d');const w=f=>{c.font='72px '+f;return c.measureText('Raqfghjm 0123').width;};
+    if(Math.abs(w('"Neue Haas Grotesk Display Pro",monospace')-w('monospace'))<1)document.getElementById('haas').classList.add('fallback');})();
+
+  // Geist Mono register
+  const PAL=[['Lab White','#EDEDEC'],['Stone','#D1CCC4'],['Lab Black','#131313'],['Smoky Amethyst','#342A48'],['Olivine Grey','#CCD5BC'],['Dusty Steel Blue','#7A98B3'],['Rust Brick','#D2512F']];
+  const reg=document.getElementById('reg');
+  const regLi=[...reg.children],moBig=document.getElementById('mo-big'),moRgb=document.getElementById('mo-rgb'),moName=document.getElementById('mo-name'),moQ=document.getElementById('mo-q');let moK=-1,moIv=0;
+  function roll(to){clearInterval(moIv);if(reduce){moBig.textContent=to;return;}let n=0;moIv=setInterval(()=>{n++;moBig.textContent=[...to].map((c,i)=>i===0||i<n-2?c:'0123456789ABCDEF'[Math.floor(Math.random()*16)]).join('');if(n>to.length+2){clearInterval(moIv);moBig.textContent=to;}},34);}
+  function setMono(k){if(k===moK)return;moK=k;const h=PAL[k][1];roll(h);moName.textContent=PAL[k][0];moRgb.textContent=[1,3,5].map(i=>parseInt(h.substr(i,2),16)).join(' ');regLi.forEach((li,i)=>li.classList.toggle('on',i===k));}
+  setMono(0);
+
+  // Kufi
+  const kfW=document.getElementById('kf-w'),kfN=document.getElementById('kf-n'),roles=[...document.querySelectorAll('#roles > div')];
+  const scSteps=[...document.querySelectorAll('#sc .st')],rules=[...document.querySelectorAll('#rules li')];
+
+  // per-sheet scroll effects: q = progress while the sheet is pinned, e = how far it has slid in
+  const FX={
+    cover(q){coverQ=sm(q);lus.forEach(paintLu);},
+    geist(q,e){drawGeist(300+400*sm(q));const amp=4*Math.sin(Math.PI*q);gSet.forEach((s,j)=>s.style.transform=amp>.05?'translateY('+(Math.sin(j*.55+q*12)*amp).toFixed(2)+'px)':'');
+      wf.forEach((d,i)=>{const k=clamp(e*1.25-i*.08,0,1);d.style.transform='translateX('+((1-sm(k))*(90+i*70)).toFixed(1)+'px)';d.style.opacity=(.2+.8*k).toFixed(3);});},
+    haas(q){const t=clamp(q*1.1,0,1)*2,sg=Math.min(1,Math.floor(t)),f=t-sg,pos=Math.min(2,sg+sm(clamp((f-.3)/.4,0,1)));strip.style.transform='translateY('+(-pos*1.3).toFixed(4)+'em)';
+      const ix=Math.round(pos),cur=['55','65','75'][ix];nhCut.textContent=cur;nhCn.textContent=['Roman','Medium','Bold'][ix];cutN.textContent=cur;cuts.forEach(li=>li.classList.toggle('on',li.dataset.w===cur));},
+    mono(q){setMono(Math.min(6,Math.floor(q*7)));moQ.textContent=q.toFixed(3);},
+    kufi(q,e){const w=Math.round(400+400*sm(q));kfW.style.fontWeight=w;kfN.textContent=w;const r=sm(clamp(e*1.15,0,1));kfW.style.clipPath=r>=.999?'none':'inset(-40% -5% -40% '+((1-r)*100).toFixed(2)+'%)';
+      roles.forEach((d,i)=>{const k=clamp(q*2.4-i*.25,0,1);d.style.transform='translateY('+((1-sm(k))*30).toFixed(1)+'px)';d.style.opacity=(.15+.85*k).toFixed(3);});},
+    scale(q,e){scSteps.forEach((d,i)=>{const k=clamp(e*1.4-.25+q*.6-i*.1,0,1);d.style.transform='translateY('+((1-sm(k))*48).toFixed(1)+'px)';d.style.opacity=(.1+.9*k).toFixed(3);});
+      rules.forEach((li,i)=>{const k=clamp(e*1.3-.2+q*1.5-i*.12,0,1);li.style.transform='translateX('+((1-sm(k))*-24).toFixed(1)+'px)';li.style.opacity=(.15+.85*k).toFixed(3);});}
+  };
+  const st=sheets.map(s=>({s,sp:s.nextElementSibling,fx:FX[s.id],prog:s.querySelector('.prog'),e:0,q:0}));
+  const DWELL=.85;
+  function layout(){const d=desk();document.documentElement.classList.toggle('stack',d);
+    st.forEach(o=>{if(d){o.s.style.top=Math.min(0,innerHeight-o.s.offsetHeight)+'px';o.sp.style.height=Math.round(innerHeight*DWELL)+'px';}else{o.s.style.top='';o.sp.style.height='0px';o.s.style.transform='';o.s.style.borderRadius='';o.s.style.setProperty('--veil',0);}});}
+  function frame(){raf=0;const d=desk();
+    st.forEach(o=>{const r=o.s.getBoundingClientRect();o.e=clamp((innerHeight-r.top)/innerHeight,0,1);
+      if(d){const t=o.sp.getBoundingClientRect().top;o.q=clamp((innerHeight-t)/Math.max(1,o.sp.offsetHeight),0,1);}
+      else o.q=clamp((innerHeight*.6-r.top)/Math.max(1,r.height*.8),0,1);
+      if(o.e>.15)enter(o.s);});
+    const cl=document.querySelector('.closing'),clE=cl?clamp((innerHeight-cl.getBoundingClientRect().top)/innerHeight,0,1):0;
+    st.forEach((o,i)=>{if(d){const nx=st[i+1],p=nx?sm(nx.e):sm(clE);o.s.style.transform=p>0?'scale('+(1-.06*p).toFixed(4)+')':'';o.s.style.setProperty('--veil',(p*.6).toFixed(3));
+        if(i>0){const rr=(28*(1-sm(o.e))).toFixed(1);o.s.style.borderRadius=rr+'px '+rr+'px 0 0';}}
+      if(o.prog)o.prog.style.setProperty('--q',o.q.toFixed(3));o.fx&&o.fx(o.q,o.e);});}
+  document.querySelectorAll('.idx a').forEach(a=>a.addEventListener('click',ev=>{if(!desk())return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;const sp=t.nextElementSibling;ev.preventDefault();
+    const y=sp.getBoundingClientRect().top+scrollY-innerHeight+sp.offsetHeight*.8;scrollTo(0,y);}));
+  let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(frame);},{passive:true});
+  addEventListener('resize',()=>{layout();gW=-1;frame();});
+  layout();frame();if(reduce)sheets.forEach(enter);
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>Promise.all(['300 80px Geist','700 80px Geist'].map(f=>document.fonts.load(f).catch(()=>0)))).then(()=>{layout();gW=-1;frame();});
+  setInterval(()=>{if(!raf)frame();},700);
+})();
+</script>
+<nav class="snv" aria-label="SAR Labs identity"><a href="../"><i>01</i>Foundations</a><a href="../typeface/" aria-current="page"><i>02</i>Typeface</a><a href="../colour/"><i>03</i>Colours</a></nav><script>(function(){const n=document.querySelector('.snv');if(!n)return;let y0=scrollY,raf=0;
+addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const y=scrollY;if(Math.abs(y-y0)<6)return;n.classList.toggle('hide',y>y0&&y>200);y0=y;});},{passive:true});
+n.addEventListener('focusin',()=>n.classList.remove('hide'));})();</script></body>
+</html>
