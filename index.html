@@ -855,7 +855,7 @@ html.js #cs [data-wipe-x]{clip-path:none}}
 .snv a[aria-current="page"]{background:#EDEDEC;color:#131313}
 .snv a[aria-current="page"] i{color:#5E5C59}
 .snv a:focus-visible{outline:3px solid #D2512F;outline-offset:2px}
-@media (max-width:480px){.snv a{padding:0 12px}.snv a i{display:none}}
+@media (max-width:640px){.snv a{padding:0 12px}.snv a i{display:none}}@media (max-width:420px){.snv a{padding:0 11px}.snv .nv-x{display:none}}@media (max-width:380px){.snv a{padding:0 8px}}
 @media (prefers-reduced-motion:reduce){.snv{transition:none}}
 </style></head><body>
 
@@ -1261,6 +1261,6 @@ html.js #cs [data-wipe-x]{clip-path:none}}
   setInterval(()=>{if(!raf)frame();},700);
 
 })();</script>
-<nav class="snv" aria-label="SAR Labs identity"><a href="./" aria-current="page"><i>01</i>Foundations</a><a href="./typeface/"><i>02</i>Typeface</a><a href="./colour/"><i>03</i>Colours</a></nav><script>(function(){const n=document.querySelector('.snv');if(!n)return;let y0=scrollY,raf=0;
+<nav class="snv" aria-label="SAR Labs identity"><a href="./" aria-current="page"><i>01</i>Foundations</a><a href="./typeface/"><i>02</i>Typeface</a><a href="./colour/"><i>03</i>Colours</a><a href="./patterns/"><i>04</i><span class="nv-x">Shapes &amp; </span>patterns</a></nav><script>(function(){const n=document.querySelector('.snv');if(!n)return;let y0=scrollY,raf=0;
 addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;const y=scrollY;if(Math.abs(y-y0)<6)return;n.classList.toggle('hide',y>y0&&y>200);y0=y;});},{passive:true});
 n.addEventListener('focusin',()=>n.classList.remove('hide'));})();</script></body></html>
